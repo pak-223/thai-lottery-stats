@@ -11,7 +11,7 @@ const navItems = [
 ]
 
 function isActive(href: string, pathname: string): boolean {
-  if (href === '/') return pathname === '/'
+  if (href === '/') return pathname === '/' || pathname.startsWith('/stat/')
   return pathname === href || pathname.startsWith(href + '/')
 }
 
