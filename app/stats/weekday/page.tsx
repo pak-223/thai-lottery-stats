@@ -140,7 +140,7 @@ function WeekdayCard({ bucket }: { bucket: WeekdayBucket }) {
   const latestDraws = bucket.draws.slice(0, 3)
 
   return (
-    <article className="rounded-[26px] border border-slate-200 bg-white p-5 shadow-sm">
+    <article id={bucket.shortLabel} className="rounded-[26px] border border-slate-200 bg-white p-5 shadow-sm scroll-mt-4">
       <div className="flex items-start justify-between gap-3">
         <div>
           <p className="text-[14px] font-semibold text-amber-700">สถิติตามวัน</p>
@@ -227,6 +227,18 @@ export default async function WeekdayStatsPage() {
           {coverageFrom && coverageTo ? ` ช่วงข้อมูล ${formatThaiDateShort(coverageFrom)} - ${formatThaiDateShort(coverageTo)}` : ''}
         </div>
       </section>
+
+      <div className="flex flex-wrap gap-2">
+        {buckets.map((bucket) => (
+          <a
+            key={bucket.key}
+            href={`#${bucket.shortLabel}`}
+            className="rounded-full border border-slate-200 bg-white px-4 py-1.5 text-[14px] font-semibold text-slate-700 hover:border-amber-200 hover:bg-amber-50 hover:text-amber-800"
+          >
+            {bucket.shortLabel}
+          </a>
+        ))}
+      </div>
 
       <section className="grid gap-4 lg:grid-cols-2">
         {buckets.map((bucket) => (
