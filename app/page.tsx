@@ -151,10 +151,10 @@ export default async function HomePage() {
 
       <section className="grid gap-4 lg:grid-cols-2">
         <div className="rounded-[26px] border border-slate-200 bg-white p-5 shadow-sm">
-          <p className="text-[14px] font-semibold text-slate-500">งานหลักของผู้ใช้</p>
-          <h2 className="mt-1 text-[23px] font-bold text-slate-950">ตรวจผลให้รู้ทันที</h2>
+          <p className="text-[14px] font-semibold text-slate-500">ตรวจลอตเตอรี่</p>
+          <h2 className="mt-1 text-[23px] font-bold text-slate-950">รู้ผลทันทีว่าถูกหรือไม่</h2>
           <p className="mt-2 text-[15px] leading-7 text-slate-600">
-            คู่แข่งส่วนใหญ่ให้กรอกเลข 6 หลักแล้วตอบตรง ๆ ว่าถูกหรือไม่ถูก รอบนี้เราปรับให้หน้าตรวจหวยทำงานแบบนั้นแล้ว
+            ใส่เลข 6 หลักจากสลาก ระบบจะบอกทันทีว่าถูกรางวัลไหน ได้เงินเท่าไร หรือไม่ถูกในงวดนี้
           </p>
           <Link href="/check" className="mt-4 flex items-center justify-between rounded-2xl bg-slate-950 px-4 py-4 text-white hover:bg-slate-800">
             <span className="font-semibold">ไปตรวจลอตเตอรี่</span>
@@ -163,7 +163,7 @@ export default async function HomePage() {
         </div>
 
         <div className="rounded-[26px] border border-slate-200 bg-white p-5 shadow-sm">
-          <p className="text-[14px] font-semibold text-slate-500">สถิติเชิงลึก</p>
+          <p className="text-[14px] font-semibold text-slate-500">สถิติย้อนหลัง</p>
           <h2 className="mt-1 text-[23px] font-bold text-slate-950">สถิติหวยตามวันในสัปดาห์</h2>
           <p className="mt-2 text-[15px] leading-7 text-slate-600">
             ดูว่าวันจันทร์ อังคาร พุธ ถึงอาทิตย์ เคยออกเลขอะไรบ้าง พร้อมเลขท้าย 2 ตัวและเลข 3 ตัวที่ออกบ่อยจากข้อมูลย้อนหลัง
@@ -178,7 +178,7 @@ export default async function HomePage() {
       <section className="rounded-[26px] border border-slate-200 bg-white p-5 shadow-sm">
         <div className="grid gap-4 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
           <div>
-            <p className="text-[14px] font-semibold text-emerald-700">Trust & source</p>
+            <p className="text-[14px] font-semibold text-emerald-700">แหล่งข้อมูลและความน่าเชื่อถือ</p>
             <h2 className="mt-1 text-[22px] font-bold text-slate-950">โปร่งใสเรื่องข้อมูลและข้อจำกัด</h2>
           </div>
           <div className="grid gap-3 text-[14px] leading-6 text-slate-600 sm:grid-cols-3">
