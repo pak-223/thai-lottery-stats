@@ -6,6 +6,7 @@ import Link from 'next/link'
 import type { LotteryStat } from '@/types/lottery'
 import FrequencyChart from '@/components/FrequencyChart'
 import DrawHistory from '@/components/DrawHistory'
+import BackButton from '@/components/BackButton'
 
 export const revalidate = 3600
 
@@ -128,12 +129,7 @@ export default async function StatPage({ params }: Props) {
         <div className="mx-auto max-w-2xl px-4 py-5 sm:px-6">
           {/* Header */}
           <div className="mb-4 flex items-center gap-3">
-            <Link
-              href="/"
-              className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-[14px] font-semibold text-slate-700 hover:bg-slate-50"
-            >
-              ← หน้าแรก
-            </Link>
+            <BackButton fallbackHref="/" label="← กลับ" />
             <h1 className="text-[22px] font-bold text-slate-950">
               สถิติเลข <span className="text-amber-700">{number}</span>
             </h1>
